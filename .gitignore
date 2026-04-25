@@ -1,0 +1,45 @@
+.env
+
+# =============================================================================
+# NEXT.JS (client/)
+# =============================================================================
+client/.next/
+client/out/
+client/build/
+client/.vercel/
+client/node_modules/
+
+
+# =============================================================================
+# FASTAPI / PYTHON (server/)
+# =============================================================================
+server/__pycache__/
+server/**/__pycache__/
+server/*.py[cod]
+server/**/*.py[cod]
+server/*.pyo
+server/.venv/
+server/venv/
+server/env/
+server/.Python
+server/.mypy_cache/
+server/.ruff_cache/
+server/.pytest_cache/
+server/.hypothesis/
+server/htmlcov/
+server/.coverage
+server/.coverage.*
+server/coverage.xml
+server/*.egg-info/
+server/dist/
+server/build/
+
+
+# =============================================================================
+# ROOT / MONOREPO
+# =============================================================================
+node_modules/
+*.swo
+*~
+.idea/
+.vscode/
